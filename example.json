@@ -1,0 +1,37 @@
+{
+  "slug": "slot-finder",
+  "name": "Appointment Slot Finder",
+  "goal": "Locate the earliest uninterrupted appointment window shared by all attendees.",
+  "input": {
+    "window": [
+      540,
+      720
+    ],
+    "duration": 30,
+    "busy": [
+      [
+        545,
+        570
+      ],
+      [
+        590,
+        610
+      ],
+      [
+        630,
+        650
+      ]
+    ]
+  },
+  "alternative": {
+    "duration": 75
+  },
+  "tool": "Intersect free windows",
+  "sector": "Scheduling",
+  "columns": {
+    "busy": [
+      "Start",
+      "End"
+    ]
+  }
+}
